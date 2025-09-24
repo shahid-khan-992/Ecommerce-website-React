@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Men's Leather Jacket",
+      "price": 120,
+      "oldPrice": 200,
+      "image": "/images/leather-jacket.png",
+      "onSale": true,
+      "newArrivals": false,
+      "category": "Mens"
+    },
+    {
+      "id": 2,
+      "name": "Women's Summer Dress",
+      "price": 250,
+      "oldPrice": 300,
+      "image": "/images/dress.png",
+      "onSale": false,
+      "newArrivals": false,
+      "category": "Womens"
+    },
+    {
+      "id": 3,
+      "name": "Kids' Cartoon T-Shirt",
+      "price": 450,
+      "oldPrice": 600,
+      "image": "/images/baby-shirt.png",
+      "onSale": false,
+      "newArrivals": true,
+      "category": "Kids"
+    },
+    {
+      "id": 4,
+      "name": "Men's Formal Shirt",
+      "price": 350,
+      "oldPrice": 500,
+      "image": "/images/shirt.png",
+      "onSale": true,
+      "newArrivals": false,
+      "category": "Mens"
+    },
+    {
+      "id": 5,
+      "name": "Women's Skirt",
+      "price": 150,
+      "oldPrice": 200,
+      "image": "/images/skirt.png",
+      "onSale": false,
+      "newArrivals": true,
+      "category": "Womens"
+    },
+    {
+      "id": 6,
+      "name": "Kids' Jeans",
+      "price": 300,
+      "oldPrice": 450,
+      "image": "/images/jeans.png",
+      "onSale": false,
+      "newArrivals": false,
+      "category": "Kids"
+    },
+    {
+      "id": 7,
+      "name": "Unisex Hoodie",
+      "price": 1550,
+      "oldPrice": 2000,
+      "image": "/images/hoodie.png",
+      "onSale": true,
+      "newArrivals": false,
+      "category": "All"
+    },
+    {
+      "id": 8,
+      "name": "Men's T-Shirt",
+      "price": 600,
+      "oldPrice": 750,
+      "image": "/images/tshirt.png",
+      "onSale": false,
+      "newArrivals": false,
+      "category": "Mens"
+    },
+    {
+      "id": 9,
+      "name": "Women's Shirt Dress",
+      "price": 320,
+      "oldPrice": 540,
+      "image": "/images/shirt-dress.png",
+      "onSale": false,
+      "newArrivals": true,
+      "category": "Womens"
+    },
+    {
+      "id": 10,
+      "name": "Kids' Sleep Suit",
+      "price": 630,
+      "oldPrice": 650,
+      "image": "/images/sleepsuit.png",
+      "onSale": false,
+      "newArrivals": true,
+      "category": "Kids"
+    },
+    {
+      "id": 11,
+      "name": "Men's Sweater",
+      "price": 899,
+      "oldPrice": 1199,
+      "image": "/images/sweater.png",
+      "onSale": true,
+      "newArrivals": false,
+      "category": "Mens"
+    },
+    {
+      "id": 12,
+      "name": "Women's Skater Dress",
+      "price": 250,
+      "oldPrice": 399,
+      "image": "/images/skater.png",
+      "onSale": false,
+      "newArrivals": false,
+      "category": "Womens"
+    }
+  ]
+}
