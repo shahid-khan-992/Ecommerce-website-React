@@ -1,5 +1,13 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { FaHeart } from "react-icons/fa";
+import db from "../../../db.json";
+
+// Products come from db.json, bundled at build time, so the live site needs no server.
+// Image paths get the site's base path (/Ecommerce-website-React/ on GitHub Pages).
+const products = db.products.map((item) => ({
+  ...item,
+  image: import.meta.env.BASE_URL + item.image.replace(/^\//, ""),
+}));
 
 const Products = ({ searchTerm, addToCart, addToWishlist }) => {
   const categories = [
@@ -11,15 +19,6 @@ const Products = ({ searchTerm, addToCart, addToWishlist }) => {
     "On Sale",
   ];
   const [activeTab, setActiveTab] = useState("All");
-  const [products, setProducts] = useState([]);
-
-  // Fetch products from fake API
-  useEffect(() => {
-    fetch("http://localhost:5000/products")
-      .then((res) => res.json())
-      .then((data) => setProducts(data))
-      .catch((error) => console.log("Error fetching products:", error));
-  }, []);
 
   const filteredItems = products.filter((item) => {
     const matchesCategory =
